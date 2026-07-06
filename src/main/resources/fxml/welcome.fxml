@@ -3,6 +3,9 @@
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.paint.Color?>
 <?import javafx.scene.paint.LinearGradient?>
@@ -10,10 +13,19 @@
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="450.0" prefWidth="675.0" style="-fx-background-color: #F7F0FD;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="257.0" layoutX="109.0" layoutY="97.0" stroke="TRANSPARENT" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeMiterLimit="20.0" strokeType="OUTSIDE" strokeWidth="0.0" width="457.0">
+      <ImageView fitHeight="202.0" fitWidth="200.0" layoutY="253.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../benang2.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="239.0" fitWidth="209.0" layoutX="465.0" layoutY="211.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../benang.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="25.0" arcWidth="25.0" height="257.0" layoutX="109.0" layoutY="97.0" stroke="TRANSPARENT" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeMiterLimit="20.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-effect: dropshadow(gaussian,rgba(0,0,0,0.25),20,0,0,8);;" width="457.0">
          <fill>
             <LinearGradient endX="0.49842271293375395" endY="1.0" startX="0.514195583972269">
                <stops>
@@ -40,18 +52,27 @@
                </stops>
             </LinearGradient>
          </fill>
+         <effect>
+            <DropShadow />
+         </effect>
       </Rectangle>
       <Label layoutX="361.0" layoutY="233.0" text="Label" />
-      <Label layoutX="256.0" layoutY="138.0" prefHeight="50.0" prefWidth="163.0" text="Welcome" textAlignment="CENTER" textFill="WHITE">
+      <Label layoutX="243.0" layoutY="131.0" prefHeight="54.0" prefWidth="190.0" text="Welcome" textAlignment="CENTER" textFill="WHITE">
          <font>
-            <Font name="Quicksand Bold" size="35.0" />
+            <Font name="Quicksand Bold" size="42.0" />
          </font>
       </Label>
-      <TextField layoutX="178.0" layoutY="199.0" />
-      <Button layoutX="204.0" layoutY="291.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="267.0" text="Button" />
-      <Label layoutX="375.0" layoutY="163.0" prefHeight="50.0" prefWidth="163.0" text="Welcome" textAlignment="CENTER" textFill="WHITE">
+      <TextField alignment="CENTER" layoutX="205.0" layoutY="242.0" prefHeight="36.0" prefWidth="267.0" promptText="your name" style="-fx-background-color: #F9F6FF;" styleClass="-fx-background-color: #F9F6FF;">
          <font>
-            <Font name="Quicksand Bold" size="35.0" />
+            <Font name="Plus Jakarta Sans Light" size="12.0" />
+         </font></TextField>
+      <Button layoutX="272.0" layoutY="299.0" mnemonicParsing="false" prefHeight="6.0" prefWidth="132.0" style="-fx-background-color: #030007;" styleClass="fx-background-color: #7B2FF7" text="Continue" textFill="WHITE" underline="true">
+         <font>
+            <Font name="Plus Jakarta Sans ExtraBold" size="12.0" />
+         </font></Button>
+      <Label layoutX="188.0" layoutY="176.0" prefHeight="50.0" prefWidth="299.0" text="What should we call you?" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Quicksand Bold" size="24.0" />
          </font>
       </Label>
    </children>

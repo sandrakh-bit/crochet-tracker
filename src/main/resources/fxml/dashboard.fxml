@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="675.0" style="-fx-background-color: #F7F0FD;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="202.0" fitWidth="200.0" layoutY="253.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../benang2.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="239.0" fitWidth="209.0" layoutX="465.0" layoutY="211.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../benang.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="233.0" layoutY="374.0" prefHeight="17.0" prefWidth="209.0" text="One stitch closer to your masterpiece.">
+         <font>
+            <Font name="Quicksand Light" size="12.0" />
+         </font></Label>
+      <Label layoutX="32.0" layoutY="39.0" prefHeight="54.0" prefWidth="286.0" text="Crochet Tracker" textAlignment="CENTER">
+         <font>
+            <Font name="Quicksand Medium" size="36.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="332.0" layoutY="75.0" prefHeight="36.0" prefWidth="267.0" promptText="your name" style="-fx-background-color: #F9F6FF;" styleClass="-fx-background-color: #F9F6FF;">
+         <font>
+            <Font name="Plus Jakarta Sans Light" size="12.0" />
+         </font></TextField>
+      <Button layoutX="85.0" layoutY="212.0" mnemonicParsing="false" prefHeight="82.0" prefWidth="244.0" style="-fx-background-color: #030007;" styleClass="fx-background-color: #7B2FF7" text="Continue" textFill="WHITE" underline="true">
+         <font>
+            <Font name="Plus Jakarta Sans ExtraBold" size="12.0" />
+         </font></Button>
+      <Label layoutX="32.0" layoutY="81.0" prefHeight="93.0" prefWidth="351.0" text="Hi, There!" textAlignment="CENTER">
+         <font>
+            <Font name="Quicksand Bold" size="72.0" />
+         </font>
+      </Label>
+      <Button layoutX="347.0" layoutY="212.0" mnemonicParsing="false" prefHeight="82.0" prefWidth="244.0" style="-fx-background-color: #030007;" styleClass="fx-background-color: #7B2FF7" text="Continue" textFill="WHITE" underline="true">
+         <font>
+            <Font name="Plus Jakarta Sans ExtraBold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
