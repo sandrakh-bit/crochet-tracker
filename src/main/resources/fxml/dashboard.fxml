@@ -2,7 +2,6 @@
 
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.TextField?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
@@ -26,20 +25,16 @@
          </font></Label>
       <Label layoutX="32.0" layoutY="39.0" prefHeight="54.0" prefWidth="286.0" text="Crochet Tracker" textAlignment="CENTER">
          <font>
-            <Font name="Quicksand Medium" size="36.0" />
+            <Font name="Quicksand Medium" size="27.0" />
          </font>
       </Label>
-      <TextField alignment="CENTER" layoutX="332.0" layoutY="75.0" prefHeight="36.0" prefWidth="267.0" promptText="your name" style="-fx-background-color: #F9F6FF;" styleClass="-fx-background-color: #F9F6FF;">
-         <font>
-            <Font name="Plus Jakarta Sans Light" size="12.0" />
-         </font></TextField>
       <Button layoutX="85.0" layoutY="212.0" mnemonicParsing="false" prefHeight="82.0" prefWidth="244.0" style="-fx-background-color: #030007;" styleClass="fx-background-color: #7B2FF7" text="Continue" textFill="WHITE" underline="true">
          <font>
             <Font name="Plus Jakarta Sans ExtraBold" size="12.0" />
          </font></Button>
-      <Label layoutX="32.0" layoutY="81.0" prefHeight="93.0" prefWidth="351.0" text="Hi, There!" textAlignment="CENTER">
+      <Label layoutX="31.0" layoutY="64.0" prefHeight="93.0" prefWidth="351.0" text="Hi, Sandra!" textAlignment="CENTER">
          <font>
-            <Font name="Quicksand Bold" size="72.0" />
+            <Font name="Quicksand Bold" size="59.0" />
          </font>
       </Label>
       <Button layoutX="347.0" layoutY="212.0" mnemonicParsing="false" prefHeight="82.0" prefWidth="244.0" style="-fx-background-color: #030007;" styleClass="fx-background-color: #7B2FF7" text="Continue" textFill="WHITE" underline="true">
